@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(venv/Scripts/python -m pytest test_scanner.py -v)",
+      "Bash(dir \"C:\\\\Users\\\\AJ\\\\Desktop\\\\TCG\\\\cardscanner-backend\\\\Sample_Cards\")"
+    ]
+  }
+}
